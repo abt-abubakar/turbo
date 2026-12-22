@@ -19,7 +19,7 @@ export default function CartPanel() {
     <Dialog.Root>
       <Dialog.Trigger
         aria-label={`Open shopping cart, ${cartCount} items`}
-        className="relative text-white transition-opacity hover:opacity-60"
+        className="relative flex items-center justify-center text-white transition-opacity hover:opacity-60"
       >
         <ShoppingCart size={19} />
 

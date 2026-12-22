@@ -32,7 +32,7 @@ export default function Header() {
   }
 
   return (
-    <header className="fixed z-40 flex h-16 w-full items-center justify-between bg-transparent px-8 text-white">
+    <header className="fixed z-40 flex h-16 w-full items-center justify-between bg-transparent px-4 text-white sm:px-8">
       {pathname === "/" ? (
         <Sidebar />
       ) : (
@@ -51,13 +51,13 @@ export default function Header() {
         </Link>
       </div>
 
-      <div className="flex items-center gap-7">
+      <div className="flex items-center gap-3 sm:gap-7">
         {pathname !== "/search" && (
           <button
             type="button"
             onClick={() => router.push("/search")}
             aria-label="Search products"
-            className="text-white transition-opacity hover:opacity-60"
+            className="flex items-center justify-center text-white transition-opacity hover:opacity-60"
           >
             <Search size={19} />
           </button>
@@ -71,7 +71,7 @@ export default function Header() {
             onClick={() => setAccountOpen((open) => !open)}
             aria-label="Account"
             aria-expanded={accountOpen}
-            className="text-white transition-opacity hover:opacity-60"
+            className="flex items-center justify-center text-white transition-opacity hover:opacity-60"
           >
             <UserRound size={19} />
           </button>

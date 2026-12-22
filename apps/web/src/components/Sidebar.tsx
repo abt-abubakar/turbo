@@ -6,7 +6,7 @@ import { PanelLeft, ChevronsLeft  } from "lucide-react";
 export default function Sidebar() {
   return (
     <Dialog.Root>
-      <Dialog.Trigger className="text-white">
+      <Dialog.Trigger className="flex items-center justify-center text-white">
         <span className="sr-only">Open menu</span>
         <PanelLeft size={19}/>
       </Dialog.Trigger>

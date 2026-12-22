@@ -8,7 +8,7 @@ export default function ChatPanel() {
     <Dialog.Root>
       <Dialog.Trigger
         aria-label="Open store assistant"
-        className="relative flex items-center text-white transition-opacity hover:opacity-60"
+        className="relative flex items-center justify-center text-white transition-opacity hover:opacity-60"
       >
         <MessageCircle  size={19} />
       </Dialog.Trigger>
