@@ -16,6 +16,10 @@ const nextConfig: NextConfig = {
         source: "/api/auth/:path*",
         destination: `${DASHBOARD_URL}/api/auth/:path*`,
       },
+      {
+        source: "/api/cart/:path*",
+        destination: `${DASHBOARD_URL}/api/cart/:path*`,
+      },
     ];
   },
 };

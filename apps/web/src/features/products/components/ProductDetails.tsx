@@ -13,7 +13,11 @@ type ProductDetailsProps = {
 export default function ProductDetails({ id }: ProductDetailsProps) {
   const router = useRouter();
 
-  const { addToCart } = useCart();
+  const {
+    addToCart,
+    loading: cartLoading,
+    error: cartError,
+  } = useCart();
   const { user, loading } = useAuth();
 
   const {
@@ -82,10 +86,17 @@ export default function ProductDetails({ id }: ProductDetailsProps) {
 
           <button
             onClick={handleAddToCart}
-            className="mt-10 w-full bg-white px-6 py-4 text-sm font-medium text-black transition-colors hover:bg-white/80"
+            disabled={cartLoading || !!cartError}
+            className="mt-10 w-full bg-white px-6 py-4 text-sm font-medium text-black transition-colors hover:bg-white/80 disabled:cursor-not-allowed disabled:opacity-50"
           >
             ADD TO CART
           </button>
+
+          {cartError && (
+            <p role="alert" className="mt-3 text-center text-sm text-red-400">
+              {cartError}
+            </p>
+          )}
 
           <p className="mt-5 text-center text-xs text-white/40">
             Shipping calculated at checkout.

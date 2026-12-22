@@ -11,6 +11,8 @@ export default function CartPanel() {
     subtotal,
     removeFromCart,
     updateQuantity,
+    loading,
+    error,
   } = useCart();
 
   return (
@@ -54,7 +56,15 @@ export default function CartPanel() {
 
           {/* Cart items */}
           <div className="flex-1 overflow-y-auto py-5">
-            {items.length === 0 ? (
+            {error && (
+              <p role="alert" className="mb-4 text-sm text-red-400">
+                {error}
+              </p>
+            )}
+
+            {loading ? (
+              <p className="text-sm text-white/50">Loading your cart...</p>
+            ) : items.length === 0 ? (
               <div className="flex h-full flex-col items-center justify-center gap-4">
                 <ShoppingCart
                   size={35}
