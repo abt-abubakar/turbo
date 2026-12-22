@@ -9,7 +9,7 @@ export async function getProducts() : Promise<Product[]>{
     return product.map(
         (item: any) => ({
             id: item.id,
-            title: item.tile,
+            title: item.title,
             price: item.price,
             image: item.image,
             description: item.description,

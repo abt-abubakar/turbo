@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { UserRound, LogOut, ChevronsLeft } from "lucide-react";
+import { UserRound, LogOut, ChevronsLeft, Search } from "lucide-react";
 import { usePathname, useRouter } from "next/navigation";
 import Link from "next/link";
 
@@ -52,6 +52,17 @@ export default function Header() {
       </div>
 
       <div className="flex items-center gap-7">
+        {pathname !== "/search" && (
+          <button
+            type="button"
+            onClick={() => router.push("/search")}
+            aria-label="Search products"
+            className="text-white transition-opacity hover:opacity-60"
+          >
+            <Search size={19} />
+          </button>
+        )}
+
         <ChatPanel />
 
         {/* Account */}
