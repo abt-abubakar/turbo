@@ -32,5 +32,6 @@ catalog:
   zod: ^4.6.7
 
 allowBuilds:
+  bcrypt: true
   sharp: false
   unrs-resolver: false

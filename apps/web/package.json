@@ -10,10 +10,13 @@
     "clean": "rm -rf .next *.tsbuildinfo"
   },
   "dependencies": {
+    "@base-ui/react": "catalog:",
     "@repo/env": "workspace:*",
     "@repo/lib": "workspace:*",
     "@repo/ui": "workspace:*",
+    "@tanstack/react-query": "^5.108.9",
     "geist": "catalog:",
+    "lucide-react": "catalog:",
     "next": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",
